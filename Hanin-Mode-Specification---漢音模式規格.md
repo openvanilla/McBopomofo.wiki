@@ -1,5 +1,5 @@
 ## History
-漢音輸入法是於1985年由松下電器技術開發公司周峻慧開發，是第一個拼音/注音兼具的智慧型輸入法。由於學習容易及變換率高，推出時曾造成相當震撼。惟當時台灣市場規模不大，日本松下逐漸縮小開發投資。現已無販售與維護。(Ref: [中文輸入法](http://zh.wikipedia.org/zh-tw/中文输入法)) Current version: 5.02 unlimited trial
+漢音輸入法是於1985年由松下電器技術開發公司[周峻慧](https://www.facebook.com/jinhueyjou)(link not confirmed)開發，是第一個拼音/注音兼具的智慧型輸入法。由於學習容易及變換率高，推出時曾造成相當震撼。惟當時台灣市場規模不大，日本松下逐漸縮小開發投資。現已無販售與維護。(Ref: [中文輸入法](http://zh.wikipedia.org/zh-tw/中文输入法)) Current version: 5.02 unlimited trial
 
 ## Switching between 中文 and 英數 input modes.
 Indicator change between 中 and ａ where ａ is a 2-byte version. Press shift to switch to EnNum and again back to Chinese.
