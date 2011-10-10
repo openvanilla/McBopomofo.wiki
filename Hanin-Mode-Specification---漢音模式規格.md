@@ -33,6 +33,9 @@ Shift-Delete
 ## General Symbols Input
 Press backslash first \, and press some key to display the candidates associated with the key. UI: candidate window. ( 按 \，此時輸入視窗會顯示一個 "符" 字。 按鍵盤上要顯示特殊符號的按鍵，然後按 空白鍵。 )
 
+aaaaaa
+bbbbbb
+
 ## 專業詞庫
 ## 自建詞庫
 ## 略語
