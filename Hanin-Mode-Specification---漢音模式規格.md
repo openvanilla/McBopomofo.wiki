@@ -1,17 +1,20 @@
 ## History
-漢音輸入法是於1985年由松下電器技術開發公司[周峻慧](https://www.facebook.com/jinhueyjou)(link not confirmed)開發，是第一個拼音/注音兼具的智慧型輸入法。由於學習容易及變換率高，推出時曾造成相當震撼。惟當時台灣市場規模不大，日本松下逐漸縮小開發投資。現已無販售與維護。(Ref: [中文輸入法](http://zh.wikipedia.org/zh-tw/中文输入法)) Current windows version: 5.02 unlimited trial.
+漢音輸入法是於1985年由松下電器技術開發公司[周峻慧](https://www.facebook.com/jinhueyjou)開發，是第一個拼音/注音兼具的智慧型輸入法。由於學習容易及變換率高，推出時曾造成相當震撼。惟當時台灣市場規模不大，日本松下逐漸縮小開發投資。現已無販售與維護。(Ref: [中文輸入法](http://zh.wikipedia.org/zh-tw/中文输入法)) Current windows version: 5.02 unlimited trial.
 
 ## 蘋果作業系統
 在 Mac OS X 之前蘋果電腦已搭售(or bundled)漢音輸入法多年，但此程式碼並沒有被轉換到 Mac OS X. 在 Mac OS X 10.3 之後蘋果電腦曾與台灣松下簽訂授權將此規格重新實作，但簽訂的授權只到 Mac OS X 10.5 不再續約 (citation needed), 較新作業系統則無漢音輸入法。
 
+## Supported Chinese Keyboard Layout / 提供幾種鍵盤排列方式讓使用者選擇
+標準注音排列, 倚天注音排列, IBM注音排列, 注音第二式, 羅馬拼音
+
 ## Switching between 中文 and 英數 input modes.
-Indicator change between 中 and ａ where ａ is a 2-byte version. Press shift to switch to EnNum and again back to Chinese.
+按 shift 切換中/英文。Indicator change between 中 and ａ where ａ is a 2-byte version. Press shift to switch to EnNum and again back to Chinese.
 
 ## Switching between more input modes.
 另外，按 Ctrl+` 可在四種輸入模式間切換，其中另外包含了 英數全形 和 地址 兩種輸入模式，地址模式可以讓您在輸入地址時有較正確的選字，例如當輸入 "萬大陸" 會自動選成 "萬大路"。
 
 ## Choosing between the commit candidates.
-手動選字可將游標移到字的上面然後按 空白鍵 或 下方向鍵 ↓，再利用「方向鍵」或是「英文列號+數字行號」來選字。(Esc 鍵可關閉選字視窗), has a set of icons of arrows to indicate there are other page in the candidates window
+手動選字可將游標移到字的上面然後按 空白鍵 或 下方向鍵 ↓，再利用「方向鍵」或是「英文列號+數字行號」來選字。(Esc 鍵可關閉選字視窗), has a set of icons of arrows to indicate there are other page in the candidates window. 可以用空白鍵直接選字/詞。而不只是叫出選字表。
 
 ## Providing 行內跟隨 and 浮動組字視窗
 
@@ -30,9 +33,32 @@ Shift-Delete
 ## Symbols and Punctuation Table
 此外，漢音輸入法還提供了 400 多個特殊符號讓您使用，只要按 Ctrl+3 便可開啟特殊符號表。
 
+## 專業詞庫
+有14個專業辭典, 如果內建辭典和辭庫仍無法滿足需求可以自己新增辭庫與系統預設辭庫切換使用。
+
+## 自建詞庫
+在詞首 shift + enter 可將詞新增入辭庫
+
+## 略語
+可以自己創建略語
+
+## Looking up 國語字典 with 部首 + 筆畫
+Ctrl-2
+
+## FALLBACK
+Esc 鍵除了可以用來關閉「選字視窗」等彈出來的視窗之外，它還有「取消最後一次辭彙自動轉換」的功能。例如: 當我輸入「漢音」兩字，繼續輸入「樂」之後，它會變成「和音樂」，若前面兩個字我想保留剛剛的「漢音」，可以按 Esc 鍵做回復。
+
+## 螢幕鍵盤
+Ctrl-5
+
+## 工具箱
+Ctrl-6
+
+## 缺點：
+只支援Big5字集
+
 ## General Symbols Input
 Press backslash first \, and press some key to display the candidates associated with the key. UI: candidate window. ( 按 \，此時輸入視窗會顯示一個 "符" 字。 按鍵盤上要顯示特殊符號的按鍵，然後按 空白鍵。 )
-
 `	‵	′  
 ~	～	︴	﹋  
 1	１	！	ㄅ	Ⅰ  
@@ -92,14 +118,3 @@ m	Ｍ	ｍ	ㄩ	Ο	Μ	Σ	一
 /	／	ㄥ	╱	／	≠	￠	？	？  
 ?	？	？  
 空白鍵	全形空白
-
-## 專業詞庫
-## 自建詞庫
-## 略語
-
-## Looking up 國語字典 with 部首 + 筆畫
-Ctrl-2
-
-## FALLBACK
-Esc 鍵除了可以用來關閉「選字視窗」等彈出來的視窗之外，它還有「取消最後一次辭彙自動轉換」的功能。例如: 當我輸入「漢音」兩字，繼續輸入「樂」之後，它會變成「和音樂」，若前面兩個字我想保留剛剛的「漢音」，可以按 Esc 鍵做回復。
-
