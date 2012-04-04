@@ -1,5 +1,5 @@
 ## History
-漢音輸入法是於1985年由松下電器技術開發公司[周峻慧](https://www.facebook.com/jinhueyjou)開發，是第一個拼音/注音兼具的智慧型輸入法。由於學習容易及變換率高，推出時曾造成相當震撼。惟當時台灣市場規模不大，日本松下逐漸縮小開發投資。現已無販售與維護。(Ref: [中文輸入法](http://zh.wikipedia.org/zh-tw/中文输入法)) Current windows version: 5.02 unlimited trial.
+漢音輸入法是於1985年由松下電器技術開發公司[周峻慧](https://www.facebook.com/jinhueyjou)以及[吳家寬](https://www.facebook.com/jiakwan)等人開發，是第一個拼音/注音兼具的智慧型輸入法。由於學習容易及變換率高，推出時曾造成相當震撼。惟當時台灣市場規模不大，日本松下逐漸縮小開發投資。現已無販售與維護。(Ref: [中文輸入法](http://zh.wikipedia.org/zh-tw/中文输入法)) Current windows version: 5.02 unlimited trial.
 
 ## 蘋果作業系統
 在 Mac OS X 之前蘋果電腦已搭售(or bundled)漢音輸入法多年，但此程式碼並沒有被轉換到 Mac OS X. 在 Mac OS X 10.3 之後蘋果電腦曾與台灣松下簽訂授權將此規格重新實作，但簽訂的授權只到 Mac OS X 10.5 不再續約 (citation needed), 較新作業系統則無漢音輸入法。
