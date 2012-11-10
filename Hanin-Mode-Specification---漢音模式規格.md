@@ -77,6 +77,8 @@ Esc 鍵除了可以用來關閉「選字視窗」等彈出來的視窗之外，�
 1. 零壹鍵盤(標準鍵盤)<br />![標準鍵盤](http://farm9.staticflickr.com/8058/8171087355_e1edc17ed0_o.png)
 1. 注音二式<br />![注音二式](http://farm9.staticflickr.com/8490/8171104254_1f99b8daf2_o.png)
 1. IBM鍵盤<br />![IBM鍵盤](http://farm9.staticflickr.com/8210/8171045167_b52d48e286_o.png)
+1. 倚天鍵盤<br />![倚天鍵盤](http://farm9.staticflickr.com/8487/8171121414_c17730700f_o.png)
+1. 羅馬拼音鍵盤<br />![羅馬拼音](http://farm9.staticflickr.com/8060/8171126206_8a65ffa6e9_o.png)
 
 ## 工具箱
 Ctrl-6
