@@ -73,9 +73,10 @@ Ctrl-2 遇到不會發音的字時，可以利用文字的筆畫或部首做字�
 Esc 鍵除了可以用來關閉「選字視窗」等彈出來的視窗之外，它還有「取消最後一次辭彙自動轉換」的功能。例如: 當我輸入「漢音」兩字，繼續輸入「樂」之後，它會變成「和音樂」，若前面兩個字我想保留剛剛的「漢音」，可以按 Esc 鍵做回復。
 
 ## 螢幕鍵盤
-Ctrl-5
-1. ![注音二式](http://farm9.staticflickr.com/8490/8171104254_1f99b8daf2_o.png)
-1. ![IBM鍵盤](http://farm9.staticflickr.com/8210/8171045167_b52d48e286_o.png)
+1. Ctrl-5
+1. 零壹鍵盤(標準鍵盤)
+1. 注音二式<br />![注音二式](http://farm9.staticflickr.com/8490/8171104254_1f99b8daf2_o.png)
+1. IBM鍵盤<br />![IBM鍵盤](http://farm9.staticflickr.com/8210/8171045167_b52d48e286_o.png)
 
 ## 工具箱
 Ctrl-6
