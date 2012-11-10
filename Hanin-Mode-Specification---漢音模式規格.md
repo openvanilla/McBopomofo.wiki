@@ -74,6 +74,8 @@ Esc 鍵除了可以用來關閉「選字視窗」等彈出來的視窗之外，�
 
 ## 螢幕鍵盤
 Ctrl-5
+1. ![注音二式](http://farm9.staticflickr.com/8490/8171104254_1f99b8daf2_o.png)
+1. ![IBM鍵盤](http://farm9.staticflickr.com/8210/8171045167_b52d48e286_o.png)
 
 ## 工具箱
 Ctrl-6
