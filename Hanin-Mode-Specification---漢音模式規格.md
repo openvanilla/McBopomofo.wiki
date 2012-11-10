@@ -42,6 +42,8 @@
 ## Choosing between the commit candidates.
 手動選字可將游標移到字的上面然後按 空白鍵 或 下方向鍵 ↓，再利用「方向鍵」或是「英文列號+數字行號」來選字。(Esc 鍵可關閉選字視窗), has a set of icons of arrows to indicate there are other page in the candidates window. 空白鍵選字：微軟的新注音輸入法2007雖然選字較以往版本聰明，但是仍有問題，如果需要選字，手指得要移開鍵盤熱區往右移點方向鍵，實在不太方便，漢音輸入法就像古老的中文輸入法般，以空白鍵呼叫選字視窗。
 
+## 在候選詞 window 跳出現可有設定「滾動」次數 2 次或 4次
+
 ## 行內跟隨 and 浮動組字視窗
 提供嶄新的In-Line(行內游標輸入)界面，免除視線移動，提供工作效率。
 
