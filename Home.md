@@ -25,6 +25,4 @@
 
 ## Release notes
 
-- [2.0.0](wiki/2.0.0)
-- [0.9.3](wiki/0.9.3)
-- [0.9.2](wiki/0.9.2)
+- [歷來版本發布記錄](https://github.com/openvanilla/McBopomofo/releases)
