@@ -1,3 +1,7 @@
+- [Appendix: 中文全形標點符號與特殊符號](#appendix-中文全形標點符號與特殊符號)
+  - [Symbols and Punctuation Table](#symbols-and-punctuation-table)
+  - [General Symbols Input](#general-symbols-input)
+
 ## History
 
 漢音輸入法是於 1985 年由松下電器技術開發公司[周峻慧](https://www.facebook.com/jinhueyjou)以及[吳家寬](https://www.facebook.com/jiakwan)等人開發，是第一個拼音/注音兼具的智慧型輸入法。由於學習容易及變換率高，推出時曾造成相當震撼。惟當時台灣市場規模不大，日本松下逐漸縮小開發投資。現已無販售與維護。(Ref: [中文輸入法](http://zh.wikipedia.org/zh-tw/中文输入法)) Current windows version: 5.02 unlimited trial.
