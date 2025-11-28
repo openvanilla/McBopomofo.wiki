@@ -24,7 +24,7 @@ o(-`д´-｡) _punctuation_^
 (⋋▂⋌) _punctuation_^
 (¬▂¬) _punctuation_^
 ಠ▃ಠ _punctuation_^
-(＞x＜)  _punctuation_^
+(＞x＜) _punctuation_^
 ╰（‵□′）╯ _punctuation_^
 (>人<) _punctuation_^
 (>_<) _punctuation_^
