@@ -24,6 +24,10 @@
 - [小麥輸入法程式架構](wiki/程式架構)
 - [詞庫開發說明](wiki/詞庫開發說明)
 
+### 台灣點字
+
+- [[台灣點字、英文、數字混排時的規則與實作]]
+
 ## Release notes
 
 - [歷來版本發布記錄](https://github.com/openvanilla/McBopomofo/releases)
